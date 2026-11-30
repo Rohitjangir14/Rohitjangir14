@@ -8,7 +8,7 @@ I’m a B.Tech student in Artificial Intelligence at B.K. Birla Institute of Eng
 | --- | --- |
 | [Universal Log Pre-processing Framework](https://github.com/Rohitjangir14/SIH2026) | A FastAPI and React application that parses heterogeneous logs, normalizes their fields, and masks sensitive values for downstream analysis. |
 | [AI Subtitle Generator](https://github.com/Rohitjangir14/ai-subtitle-generator) | A Streamlit workflow that extracts audio, transcribes speech with Whisper, and exports SRT captions or an MP4 with burned-in subtitles. |
-| [Neptune Edit Studio](https://github.com/Rohitjangir14/project-case-studies/blob/main/neptune-edit-studio.md) | A case study on shared timeline mapping, caption timing, background render jobs, and revision checks in a local video editor. |
+| [Neptune Edit Studio](https://github.com/Rohitjangir14/neptune-edit-studio) | A local video editor with shared timeline mapping, caption timing, background render jobs, and revision checks. [Engineering case study](https://github.com/Rohitjangir14/project-case-studies/blob/main/neptune-edit-studio.md). |
 | [Job Search Research Assistant](https://github.com/Rohitjangir14/project-case-studies#job-search-research-assistant) | A case study on using Python, SQLite, and Playwright to track job research, résumé checks, and review before submission. |
 
 [Portfolio](https://portfolio-rohit-b9da.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rohit-jangir-483587296/)

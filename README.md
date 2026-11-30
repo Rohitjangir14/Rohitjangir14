@@ -9,6 +9,7 @@ I’m a B.Tech student in Artificial Intelligence at B.K. Birla Institute of Eng
 | [Universal Log Pre-processing Framework](https://github.com/Rohitjangir14/SIH2026) | A FastAPI and React application that parses heterogeneous logs, normalizes their fields, and masks sensitive values for downstream analysis. |
 | [AI Subtitle Generator](https://github.com/Rohitjangir14/ai-subtitle-generator) | A Streamlit workflow that extracts audio, transcribes speech with Whisper, and exports SRT captions or an MP4 with burned-in subtitles. |
 | [Neptune Edit Studio](https://github.com/Rohitjangir14/neptune-edit-studio) | A local video editor with shared timeline mapping, caption timing, background render jobs, and revision checks. [Engineering case study](https://github.com/Rohitjangir14/project-case-studies/blob/main/neptune-edit-studio.md). |
-| [Job Search Research Assistant](https://github.com/Rohitjangir14/project-case-studies#job-search-research-assistant) | A case study on using Python, SQLite, and Playwright to track job research, résumé checks, and review before submission. |
+| [Job Search Research Assistant](https://github.com/Rohitjangir14/job-search-research-assistant) | Uses Python, SQLite, and Playwright to track postings, compare résumé text, and prepare forms for review. The public release includes synthetic candidate data. |
+| [GST batch reconciliation](https://github.com/Rohitjangir14/project-case-studies/blob/main/gst-batch-reconciliation.md) | Internship case study on mixed-format input, 12-month period coverage, and duplicate lineage. |
 
 [Portfolio source and write-ups](https://github.com/Rohitjangir14/portfolio) · [LinkedIn](https://www.linkedin.com/in/rohit-jangir-483587296/)
